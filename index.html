@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Demeke | Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f8ff;
+  color: #18324d;
+  line-height: 1.7;
+}
+
+header {
+  background: #0754a5;
+  color: white;
+  padding: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+nav {
+  background: #063b77;
+  padding: 15px 8px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 17px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover { color: #8dc7ff; }
+
+.hero {
+  background: linear-gradient(135deg,#0754a5,#0b82d8);
+  color: white;
+  text-align: center;
+  padding: 85px 20px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin: 12px 0;
+}
+
+.hero h2 {
+  font-size: 21px;
+  margin-bottom: 15px;
+}
+
+.hero p { margin-bottom: 20px; }
+
+.btn {
+  display: inline-block;
+  background: white;
+  color: #0754a5;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 7px;
+  font-weight: bold;
+}
+
+section {
+  max-width: 950px;
+  margin: auto;
+  padding: 55px 20px;
+}
+
+.section-title {
+  color: #0754a5;
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.about {
+  text-align: center;
+}
+
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(140px,1fr));
+  gap: 15px;
+}
+
+.skill {
+  background: white;
+  border: 1px solid #c9def4;
+  padding: 20px 10px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px #dce8f5;
+}
+
+.project {
+  background: white;
+  padding: 20px;
+  margin: 15px 0;
+  border-left: 5px solid #0875c9;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px #dce8f5;
+}
+
+.project h3 { color: #0754a5; }
+
+.contact { text-align: center; }
+
+footer {
+  background: #063b77;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+@media(max-width:600px) {
+  .hero h1 { font-size: 33px; }
+  .hero { padding: 65px 15px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">DEMEKE.</div>
+  <div>MY PORTFOLIO</div>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#education">Education</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+  <p>WELCOME TO MY WEBSITE</p>
+  <h1>I'm Demeke</h1>
+  <h2>Electrical and Computer Engineer</h2>
+  <p>Engineering | Technology | Innovation</p>
+  <a href="#about" class="btn">Discover More</a>
+</div>
+
+<section id="about" class="about">
+  <h2 class="section-title">About Me</h2>
+  <p>
+    Hello! My name is Demeke.
+    I am an Electrical and Computer Engineer
+    interested in technology, innovation,
+    renewable energy and engineering solutions.
+  </p>
+</section>
+
+<section id="education">
+  <h2 class="section-title">Education</h2>
+  <div class="project">
+    <h3>Electrical and Computer Engineering</h3>
+    <p>Academic Background and Professional Development</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">My Skills</h2>
+  <div class="skills">
+    <div class="skill">Electrical Engineering</div>
+    <div class="skill">Computer Technology</div>
+    <div class="skill">Web Development</div>
+    <div class="skill">Solar Energy</div>
+    <div class="skill">Renewable Energy</div>
+    <div class="skill">Technical Design</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="section-title">My Projects</h2>
+
+  <div class="project">
+    <h3>Solar Energy</h3>
+    <p>Renewable energy and solar technology projects.</p>
+  </div>
+
+  <div class="project">
+    <h3>Electrical Engineering</h3>
+    <p>Electrical systems and technical solutions.</p>
+  </div>
+
+  <div class="project">
+    <h3>Web Development</h3>
+    <p>Website design and digital development.</p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2 class="section-title">Contact Me</h2>
+  <p>Email: your@email.com</p>
+  <p>Phone: Your phone number</p>
+</section>
+
+<footer>
+  <p>© 2026 Demeke | Professional Portfolio</p>
+  <p>Engineering • Technology • Innovation</p>
+</footer>
+
+</body>
+</html>
