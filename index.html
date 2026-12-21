@@ -80,6 +80,18 @@ header {
   html, body {
     max-width: 100% !important;
     overflow-x: hidden !important;
+    img,
+  img[src*="Demeke"],
+  .Demeke-img,
+  .avatar {
+    width: 90px !important;
+    height: 90px !important;
+    max-width: 90px !important;
+    max-height: 90px !important;
+    object-fit: cover !important;
+    border-radius: 50% !important;
+    display: block !important;
+    margin: 10px auto !important;
   }
   img,
   img[src*="profile"],
@@ -93,6 +105,7 @@ header {
     border-radius: 50% !important;
     display: block !important;
     margin: 10px auto !important;
+  }
   }
 .logo {
   font-size: 25px;
