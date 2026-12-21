@@ -22,6 +22,38 @@
   object-fit: cover;
   border-radius: 50%;
 }
+  
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const input = document.getElementById("galleryPhoto");
+    const img = document.getElementById("aboutPreview");
+    if (!input || !img) return;
+
+    // ቀድሞ የተቀመጠ ፎቶ ካለ መልሰህ አሳይ
+    const savedPhoto = localStorage.getItem("demeke_about_photo");
+    if (savedPhoto) {
+      img.src = savedPhoto;
+      img.style.display = "block";
+    }
+
+    input.addEventListener("change", () => {
+      const file = input.files && input.files[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      reader.onload = () => {
+        img.src = reader.result;
+        img.style.display = "block";
+        try {
+          localStorage.setItem("demeke_about_photo", reader.result);
+        } catch (e) {
+          // ፎቶው በጣም ትልቅ ከሆነ localStorage ሊሞላ ይችላል
+        }
+      };
+      reader.readAsDataURL(file);
+    });
+  });
+</script>
 html,
 body {
   overflow-x: hidden;
